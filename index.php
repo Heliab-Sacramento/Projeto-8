@@ -21,7 +21,7 @@
 
 <body>
 
-    <?php include __DIR__ . '/header.php'; ?>
+    <?php include 'header.php'; ?>
 
     <div class="p-1 bg-success-subtle text-success-emphasis">
         <h1>Sistema de Farmácia</h1>

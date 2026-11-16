@@ -1,6 +1,6 @@
-<?php include __DIR__ . '/header.php';
+<?php include 'header.php';
 session_start();
-require_once __DIR__ . '/dao.php';
+require_once 'dao.php';
 
 $erro = "";
 ?>

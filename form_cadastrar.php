@@ -1,3 +1,9 @@
+<?php include 'header.php';
+session_start();
+require_once 'dao.php';
+
+$erro = "";
+?>
 <!DOCTYPE html>
 <html lang="en">
 

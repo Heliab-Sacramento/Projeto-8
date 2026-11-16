@@ -29,7 +29,7 @@
                     </button>
                 </a>
 
-                <a href="cadastro.php" class="text-decoration-none me-1">
+                <a href="form_cadastrar.php" class="text-decoration-none me-1">
                     <button class="nav-link text-white bg-success" id="nav-profile-tab" type="button">
                         Cadastro
                     </button>
