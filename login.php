@@ -26,7 +26,7 @@ $erro = "";
                     <div class="card shadow rounded-3 border-0 w-100">
 
                         <div class="card shadow p-4 card-body">
-                            <form class="d-flex flex-column  align-items-center" action="login.php" method="post">
+                            <form class="d-flex flex-column  align-items-center" action="menu.php" method="post">
                                 <?php
                                 if ($erro != "") {
                                     echo "<div class='alert alert-danger text-center'>";
@@ -37,9 +37,9 @@ $erro = "";
                                 <img class="mb-4" height="57" width="72" src="img/logo.png">
                                 <pre>
             <label for="">E-mail</label>
-            <input type="email" name="email" id="" class="form-control">
+            <input type="email" name="email" id="email" class="form-control">
             <label for="">Senha</label>
-            <input type="password" name="senha" id="" class="form-control">
+            <input type="password" name="senha" id="senha" class="form-control">
 
             <input type="submit" value="Enviar" class="btn btn-success">    <input type="reset" value="Limpar" class="btn btn-outline-secondary">
             <a href="redefinirsenha.php">Esqueceu senha? Redefinir senha</a>

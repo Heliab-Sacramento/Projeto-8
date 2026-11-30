@@ -16,22 +16,11 @@ catch(Exception $erro){
     exit;
 }
 }
-public function autenticar($nome, $data_nascimento, $email, $senha){
-    $sql="select * from usuario where nome ='".$nome." and data_nascimento=".$data_nascimento." and email=".$email." and senha=".$senha."'";
-    $stmt = $this -> pdo -> query($sql);
+public function autenticar($email, $senha){
+    $sql="select * from usuario where email=".$email." and senha=".$senha."'";
+    $stmt = $this->pdo->query($sql);
     $linha = $stmt->fetch();
     return $linha;
-}
-public function listarUsuarios(){
-    $stmt = $this -> pdo -> prepare("select * from login");
-    $stmt->execute();
-    $usuario=$stmt->fetchAll();
-    return $usuario;
-}
-PUBLIC FUNCTION removerUsuario ($id){
-    $stmt = $this->pdo->prepare ("delete from login where id = :id");
-    $stmt->bindParam(':id', $id);
-    $stmt->execute();
 }
 public function cadastrarUsuario ($nome, $data_nascimento, $email, $senha){
 try{
