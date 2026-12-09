@@ -35,7 +35,7 @@
                     </button>
                 </a>
 
-                <a href="menu.php" class="text-decoration-none me-1">
+                <a href="medicamento.php" class="text-decoration-none me-1">
                     <button class="nav-link active bg-success text-white me-1" id="nav-contact-tab" type="button">
                         Área comercial
                     </button>

@@ -53,14 +53,6 @@
                         Fornecedores
                     </a>
 
-                    <a href="compras.php" class="list-group-item list-group-item-action border-0 rounded mb-2">
-                        Compras
-                    </a>
-
-                    <a href="vendas.php" class="list-group-item list-group-item-action border-0 rounded mb-2">
-                        Vendas
-                    </a>
-
                     <a href="usuarios.php" class="list-group-item list-group-item-action border-0 rounded mb-2">
                         Usuários
                     </a>

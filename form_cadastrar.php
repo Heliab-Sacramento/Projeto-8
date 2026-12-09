@@ -1,5 +1,5 @@
 <?php include 'header.php';
-session_start()
+session_start();
 require_once 'dao.php';
 
 $erro = "";

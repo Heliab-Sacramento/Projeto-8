@@ -26,7 +26,7 @@ $erro = "";
                     <div class="card shadow rounded-3 border-0 w-100">
 
                         <div class="card shadow p-4 card-body">
-                            <form class="d-flex flex-column  align-items-center" action="menu.php" method="post">
+                            <form class="d-flex flex-column  align-items-center" action="autenticar.php" method="post">
                                 <?php
                                 if ($erro != "") {
                                     echo "<div class='alert alert-danger text-center'>";
